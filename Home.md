@@ -16,5 +16,6 @@ There are dedicated discussion pages for:
 * [Ethical discussion](https://github.com/Bridge-The-Divide/General-Discussion/wiki/Ethical-discussion)
 * [Existing tools and projects](https://github.com/Bridge-The-Divide/General-Discussion/wiki/Existing-tools-and-projects)
 * [Principal technical discussions](https://github.com/Bridge-The-Divide/General-Discussion/wiki/Principal-technical-ideas)
+* more to come if necessary ...
 
 
