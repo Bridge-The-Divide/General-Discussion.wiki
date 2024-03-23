@@ -11,4 +11,9 @@ One important aim of this project is to build our tools such, that it is hard to
 
 This is the general idea of this GitHub organization.
 
+There are dedicated discussion pages for:
+[Ethical discussion](https://github.com/Bridge-The-Divide/General-Discussion/wiki/Ethical-discussion)
+[Existing tools and projects](https://github.com/Bridge-The-Divide/General-Discussion/wiki/Existing-tools-and-projects)
+
+
 
